@@ -2,7 +2,6 @@ I'm a software engineer with 5+ years of hands-on experience building and deploy
 
 💼 I’ve led backend engineering for:
 - **Zedi**: A crypto to cash offramp application seamlessly converting crypto currencies to fiat – https://cointag.app
-- **Mybitstore**: A live crypto trading platform with fiat/crypto integrations, KYC, and Bitcoin node infrastructure.
 
 From integrating full/pruned Bitcoin nodes to architecting REST APIs, launching mobile apps, and configuring secure servers, I bring both startup hustle and senior-level software thinking.
 
